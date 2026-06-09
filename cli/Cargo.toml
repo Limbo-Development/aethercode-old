@@ -1,15 +1,15 @@
 [package]
-name = "code-cli"
+name = "aethercode-cli"
 version = "0.1.0"
 edition = "2021"
-default-run = "code"
+default-run = "aethercode"
 
 [lib]
 name = "cli"
 path = "src/lib.rs"
 
 [[bin]]
-name = "code"
+name = "aethercode"
 
 [dependencies]
 futures = "0.3.28"

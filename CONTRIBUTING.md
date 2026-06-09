@@ -1,99 +1,53 @@
-# Contributing to VS Code
+# Contributing to AetherCode
 
-Welcome, and thank you for your interest in contributing to VS Code!
+Thanks for your interest in AetherCode! Whether you're reporting a bug, suggesting a feature, or submitting code, we appreciate your help.
 
-There are several ways in which you can contribute, beyond writing code. The goal of this document is to provide a high-level overview of how you can get involved.
+## Getting Started
 
-## Asking Questions
+1. Fork the repository and clone your fork
+2. Install dependencies: `npm install`
+3. Compile the project: `npm run compile`
+4. Create a branch for your changes: `git checkout -b my-feature`
 
+## Reporting Bugs
 
-Have a question? Instead of opening an issue, please ask on [Stack Overflow](https://stackoverflow.com/questions/tagged/visual-studio-code) using the tag `visual-studio-code`.
+Found something broken? Open an issue on [GitHub](https://github.com/Limbo-Development/aethercode/issues) with:
 
-The active community will be eager to assist you. Your well-worded question will serve as a resource to others searching for help.
+- AetherCode version (check the About dialog)
+- Your operating system
+- Steps to reproduce the problem
+- What you expected vs. what actually happened
+- Any relevant screenshots or error output
 
-## Providing Feedback
+Before opening a new issue, search existing issues to avoid duplicates.
 
-Your comments and feedback are welcome, and the development team is available via a handful of different channels.
+## Suggesting Features
 
-See the [Feedback Channels](https://github.com/microsoft/vscode/wiki/Feedback-Channels) wiki page for details on how to share your thoughts.
+Feature requests are welcome. Open an issue describing:
 
-## Reporting Issues
+- What you'd like to see
+- Why it would be useful
+- How you envision it working
 
-Have you identified a reproducible problem in VS Code? Do you have a feature request? We want to hear about it! Here's how you can report your issue as effectively as possible.
+## Submitting Code
 
-### Identify Where to Report
+1. Make sure your changes compile without errors
+2. Test your changes manually to verify they work as expected
+3. Write clear commit messages describing what changed and why
+4. Open a pull request against `main` with a description of your changes
 
-The VS Code project is distributed across multiple repositories. Try to file the issue against the correct repository. Check the list of [Related Projects](https://github.com/microsoft/vscode/wiki/Related-Projects) if you aren't sure which repo is correct.
+Keep pull requests focused — one feature or fix per PR.
 
-Can you recreate the issue even after [disabling all extensions](https://code.visualstudio.com/docs/editor/extension-gallery#_disable-an-extension)? If you find the issue is caused by an extension you have installed, please file an issue on the extension's repo directly.
+## Code Style
 
-### Look For an Existing Issue
+- Follow the existing patterns in the codebase
+- Use TypeScript for new code
+- Run the linter before submitting: `npm run eslint`
 
-Before you create a new issue, please do a search in [open issues](https://github.com/microsoft/vscode/issues) to see if the issue or feature request has already been filed.
+## Community
 
-Be sure to scan through the [most popular](https://github.com/microsoft/vscode/issues?q=is%3Aopen+is%3Aissue+label%3Afeature-request+sort%3Areactions-%2B1-desc) feature requests.
+Join the [Discord Server](https://discord.com/invite/XMAM3PTa7R) and head to the AetherCode category to discuss development, ask questions, or chat with the team.
 
-If you find your issue already exists, make relevant comments and add your [reaction](https://github.com/blog/2119-add-reactions-to-pull-requests-issues-and-comments). Use a reaction in place of a "+1" comment:
+## License
 
-* 👍 - upvote
-* 👎 - downvote
-
-If you cannot find an existing issue that describes your bug or feature, create a new issue using the guidelines below.
-
-### Writing Good Bug Reports and Feature Requests
-
-File a single issue per problem and feature request. Do not enumerate multiple bugs or feature requests in the same issue.
-
-Do not add your issue as a comment to an existing issue unless it's for the identical issue. Many issues look similar but have different causes.
-
-The more information you can provide, the more likely someone will be successful at reproducing the issue and finding a fix.
-
-The built-in tool for reporting an issue, which you can access by using `Report Issue` in VS Code's Help menu, can help streamline this process by automatically providing the version of VS Code, all your installed extensions, and your system info. Additionally, the tool will search among existing issues to see if a similar issue already exists.
-
-Please include the following with each issue:
-
-* Version of VS Code
-* Your operating system
-* List of extensions that you have installed
-* Reproducible steps (1... 2... 3...) that cause the issue
-* What you expected to see, versus what you actually saw
-* Images, animations, or a link to a video showing the issue occurring
-* A code snippet that demonstrates the issue or a link to a code repository the developers can easily pull down to recreate the issue locally
-  * **Note:** Because the developers need to copy and paste the code snippet, including a code snippet as a media file (i.e. .gif) is not sufficient.
-* Errors from the Dev Tools Console (open from the menu: Help > Toggle Developer Tools)
-
-### Creating Pull Requests
-
-* Please refer to the article on [creating pull requests](https://github.com/microsoft/vscode/wiki/How-to-Contribute#pull-requests) and contributing to this project.
-
-### Final Checklist
-
-Please remember to do the following:
-
-* [ ] Search the issue repository to ensure your report is a new issue
-* [ ] Recreate the issue after disabling all extensions
-* [ ] Simplify your code around the issue to better isolate the problem
-
-Don't feel bad if the developers can't reproduce the issue right away. They will simply ask for more information!
-
-### Follow Your Issue
-
-Once submitted, your report will go into the [issue tracking](https://github.com/microsoft/vscode/wiki/Issue-Tracking) workflow. Be sure to understand what will happen next, so you know what to expect and how to continue to assist throughout the process.
-
-## Automated Issue Management
-
-We use GitHub Actions to help us manage issues. These Actions and their descriptions can be [viewed here](https://github.com/microsoft/vscode-github-triage-actions). Some examples of what these Actions do are:
-
-* Automatically close any issue marked `info-needed` if there has been no response in the past 7 days.
-* Automatically lock issues 45 days after they are closed.
-* Automatically implement the VS Code [feature request pipeline](https://github.com/microsoft/vscode/wiki/Issues-Triaging#managing-feature-requests).
-
-If you believe the bot got something wrong, please open a new issue and let us know.
-
-## Contributing Fixes
-
-If you are interested in writing code to fix issues, please see [How to Contribute](https://github.com/microsoft/vscode/wiki/How-to-Contribute) in the wiki.
-
-## Thank You
-
-Your contributions to open source, large or small, make great projects like this possible. Thank you for taking the time to contribute.
+By contributing, you agree that your contributions will be licensed under the [MIT License](LICENSE.txt).

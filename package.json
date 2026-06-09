@@ -1,5 +1,5 @@
 {
-  "name": "code-oss-dev",
+  "name": "aethercode-dev",
   "version": "1.125.0",
   "distro": "b85469481bdd242ea1c0b9c07894f86c2b6fa408",
   "author": {
@@ -274,10 +274,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/microsoft/vscode.git"
+    "url": "https://github.com/Limbo-Development/aethercode.git"
   },
   "bugs": {
-    "url": "https://github.com/microsoft/vscode/issues"
+    "url": "https://github.com/Limbo-Development/aethercode/issues"
   },
   "optionalDependencies": {
     "windows-foreground-love": "0.6.1"

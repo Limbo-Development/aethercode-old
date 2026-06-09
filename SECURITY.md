@@ -1,14 +1,22 @@
-<!-- BEGIN MICROSOFT SECURITY.MD V1.0.0 BLOCK -->
+# Security Policy
 
-## Security
+## Reporting Vulnerabilities
 
-Microsoft takes the security of our software products and services seriously, which
-includes all source code repositories in our GitHub organizations.
+If you discover a security vulnerability in AetherCode, please **do not** open a public GitHub issue. Instead, report it privately by making a ticket in our [Discord](https://discord.com/invite/XMAM3PTa7R) or through [GitHub's private vulnerability reporting](https://github.com/Limbo-Development/aethercode/security/advisories/new).
 
-**Please do not report security vulnerabilities through public GitHub issues.**
+Please include:
 
-For security reporting information, locations, contact information, and policies,
-please review the latest guidance for Microsoft repositories at
-[https://aka.ms/SECURITY.md](https://aka.ms/SECURITY.md).
+- Description of the vulnerability
+- Steps to reproduce
+- Potential impact
+- Any suggested fixes (optional)
 
-<!-- END MICROSOFT SECURITY.MD BLOCK -->
+We'll acknowledge your report within 48 hours and work with you to understand and address the issue before any public disclosure.
+
+## Scope
+
+This security policy applies to AetherCode distributed through [Limbo Development](https://github.com/Limbo-Development). For issues specific to the upstream Code - OSS or Visual Studio Code, please report them through [Microsoft's security channels](https://aka.ms/SECURITY.md).
+
+## Supported Versions
+
+Security updates are provided for the latest release of AetherCode.
